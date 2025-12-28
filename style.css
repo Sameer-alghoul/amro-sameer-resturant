@@ -1,0 +1,352 @@
+:root {
+    --bg: #0b0f14;
+    --panel: rgba(255, 255, 255, .06);
+    --stroke: rgba(255, 255, 255, .12);
+    --text: rgba(255, 255, 255, .92);
+    --muted: rgba(255, 255, 255, .68);
+    --brand: #e11d48;
+    --brand2: #f59e0b;
+    --radius: 18px;
+}
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url("images/bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+* {
+    box-sizing: border-box
+}
+
+html,body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(900px 500px at 15% 10%, rgba(225, 29, 72, .25), transparent 60%),
+        radial-gradient(700px 420px at 85% 15%, rgba(245, 158, 11, .20), transparent 55%),
+        linear-gradient(180deg, #070a0f, #0b0f14);
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px
+}
+.container{
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+.glass {
+    background: var(--panel);
+    border: 1px solid var(--stroke);
+    border-radius: var(--radius);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+    background: rgba(7, 10, 15, .58);
+    border-bottom: 1px solid var(--stroke);
+}
+
+.navInner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+    letter-spacing: .2px
+}
+
+.brandMark {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--brand), var(--brand2));
+    box-shadow: 0 0 0 6px rgba(225, 29, 72, .12);
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.links a {
+    padding: 8px 10px;
+    border-radius: 999px;
+    color: var(--muted);
+    border: 1px solid transparent;
+}
+
+.links a.active,
+.links a:hover {
+    background: rgba(225, 29, 72, .14);
+    border-color: rgba(225, 29, 72, .28);
+    color: var(--text);
+}
+
+.hero {
+    position: relative;
+    border-radius: calc(var(--radius) + 6px);
+    overflow: hidden;
+    border: 1px solid var(--stroke);
+    min-height: 360px;
+}
+.nav{
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a{
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.nav a:hover{
+  color: #f59e0b;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(7, 10, 15, .88), rgba(7, 10, 15, .42)),
+        url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: saturate(1.05) contrast(1.05);
+}
+
+.heroContent {
+    position: relative;
+    padding: 44px 28px;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 18px;
+    align-items: center;
+}
+
+.kicker {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(245, 158, 11, .26);
+    background: rgba(245, 158, 11, .12);
+    width: fit-content;
+    font-size: 12px;
+}
+
+h1 {
+    margin: 10px 0 10px;
+    font-size: 46px;
+    line-height: 1.05
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.ctaRow {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 16px
+}
+
+.btn {
+    border: 0;
+    cursor: pointer;
+    padding: 12px 14px;
+    border-radius: 14px;
+    font-weight: 900;
+    color: white;
+    background: linear-gradient(135deg, var(--brand), var(--brand2));
+}
+
+.btnGhost {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .18);
+    color: var(--text);
+}
+
+.card {
+    padding: 18px;
+    border-radius: var(--radius);
+    border: 1px solid var(--stroke);
+    background: var(--panel);
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0 12px
+}
+
+.sectionTitle h2 {
+    margin: 0;
+    font-size: 22px
+}
+
+.badge {
+    font-size: 12px;
+    color: var(--muted);
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .14);
+    background: rgba(255, 255, 255, .06);
+}
+
+.rowBetween {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px
+}
+
+.price {
+    font-weight: 900
+}
+
+.small {
+    font-size: 12px
+}
+
+.input {
+    width: 100%;
+    padding: 12px 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .14);
+    color: var(--text);
+    outline: none;
+}
+
+.form {
+    display: grid;
+    gap: 10px
+}
+
+.menuCard {
+    overflow: hidden;
+    padding: 0
+}
+
+.menuImg {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.menuImg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, .55));
+}
+
+.menuBody {
+    padding: 14px 16px
+}
+
+.footer {
+    margin-top: 18px;
+    padding: 16px;
+    color: var(--muted);
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, .10);
+}
+
+@media (max-width: 980px) {
+    .heroContent {
+        grid-template-columns: 1fr
+    }
+
+    h1 {
+        font-size: 38px
+    }
+
+    .grid3 {
+        grid-template-columns: 1fr 1fr
+    }
+}
+
+@media (max-width: 520px) {
+
+    .grid3,
+    .grid2 {
+        grid-template-columns: 1fr
+    }
+
+    h1 {
+        font-size: 34px
+    }
+}
+.hero{
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h1{
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p{
+  font-size: 20px;
+  opacity: 0.8;
+}

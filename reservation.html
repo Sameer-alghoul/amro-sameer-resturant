@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Picante Inspired • Reservation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="navInner">
+      <a class="brand" href="index.html">
+        <span class="brandMark"></span>
+        <span>Picante Inspired</span>
+      </a>
+      <nav class="links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a class="active" href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="sectionTitle">
+      <h2>Reservation</h2>
+      <span class="badge">Form (JS)</span>
+    </div>
+
+    <div class="card glass">
+      <form id="reserveForm" class="form">
+        <div class="grid2">
+          <div>
+            <label class="small muted">Full name</label>
+            <input class="input" name="name" required placeholder="Your name" />
+          </div>
+          <div>
+            <label class="small muted">Phone</label>
+            <input class="input" name="phone" required placeholder="05x xxx xxxx" />
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div>
+            <label class="small muted">Date</label>
+            <input class="input" type="date" name="date" required />
+          </div>
+          <div>
+            <label class="small muted">Time</label>
+            <input class="input" type="time" name="time" required />
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div>
+            <label class="small muted">Guests</label>
+            <input class="input" type="number" min="1" max="20" name="guests" value="2" required />
+          </div>
+          <div>
+            <label class="small muted">Note</label>
+            <input class="input" name="note" placeholder="Any preference?" />
+          </div>
+        </div>
+
+        <button class="btn" type="submit">Confirm Reservation</button>
+        <p id="reserveMsg" class="muted small"></p>
+      </form>
+    </div>
+  </main>
+
+  <div class="footer container">© 2025 • HTML/CSS/JS version</div>
+  <script src="app.js"></script>
+</body>
+</html>
